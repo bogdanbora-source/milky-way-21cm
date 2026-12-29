@@ -24,6 +24,7 @@ This takes about half a minute on a laptop. It only reads `data/` and writes the
 | `data/lab` | The LAB survey in slices of 10 km/s, for the brightness scale and the comparison |
 | `scripts` | The analysis, see below |
 | `figures` | The figures as they are in the paper |
+| `guide` | How to build the telescope: the [build guide](guide/Radio_Telescope_Build_Guide.pdf) as a PDF, its six drawings (PNG and SVG) and two photos with the parts labelled |
 
 A raw file is called, for example, `S52_10_l160.00_b+00_on.csv`: session 52, position 10, Galactic longitude 160° and latitude 0°. The file with `_on` is the position itself and the one with `_ref` is its reference position, which is given in the first line of the file. Each row is one sweep of 10 s in the format of `rtl_power`: date, local time, lowest and highest frequency (Hz), step (Hz), number of samples, and then the power in dB.
 
@@ -38,7 +39,7 @@ A raw file is called, for example, `S52_10_l160.00_b+00_on.csv`: session 52, pos
 
 ## Licence and credits
 
-The code is under the [MIT licence](LICENSE). Our recordings, tables and figures are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so you can use them if you name the source.
+The code is under the [MIT licence](LICENSE). Our recordings, tables, figures and the build guide are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so you can use them if you name the source.
 
 The files in `data/lab` are not ours. They come from the Leiden/Argentine/Bonn survey, in the maps that Land & Slosar made from it, which we took from NASA's [LAMBDA archive](https://lambda.gsfc.nasa.gov/). If you use them, please cite:
 
