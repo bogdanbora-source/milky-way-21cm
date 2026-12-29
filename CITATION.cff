@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these data or scripts, please cite them as below."
+type: dataset
+title: "Can a €200 radio telescope map the Milky Way? Data and code"
+authors:
+  - family-names: Bora
+    given-names: Bogdan
+    affiliation: "Emil Racoviță National College, Cluj-Napoca"
+    orcid: "https://orcid.org/0009-0003-9809-3865"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/bogdanbora-source/milky-way-21cm"
+keywords:
+  - radio astronomy
+  - 21 cm line
+  - neutral hydrogen
+  - Milky Way
+  - low-cost radio telescope
+  - rtl_power
+abstract: >-
+  Data and code for the paper "Can a €200 radio telescope map the Milky Way?".
+  The data are 1,788 rtl_power recordings of the 21 cm line of hydrogen, made at
+  894 positions and their reference positions with a 1.1 m satellite dish in
+  Romania between 6 July and 19 December 2026, together with the calibrated
+  spectra and the maps of the LAB survey used for the brightness scale and the
+  comparison. The Python scripts turn the recordings into a map of the outer
+  Milky Way and draw Figures 2 to 12. The code is under the MIT licence and our
+  data, tables and figures are under CC BY 4.0. The LAB maps are from Kalberla et
+  al. (2005) and Land & Slosar (2007), from NASA's LAMBDA archive.
