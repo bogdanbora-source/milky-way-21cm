@@ -39,7 +39,7 @@ A raw file is called, for example, `S52_10_l160.00_b+00_on.csv`: session 52, pos
 
 ## Licence and credits
 
-The code is under the [MIT licence](LICENSE). Our recordings, tables, figures and the build guide are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so you can use them if you name the source.
+The code is under the [MIT licence](LICENSE). Our recordings, tables and figures are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so you can use them if you name the source.
 
 The files in `data/lab` are not ours. They come from the Leiden/Argentine/Bonn survey, in the maps that Land & Slosar made from it, which we took from NASA's [LAMBDA archive](https://lambda.gsfc.nasa.gov/). If you use them, please cite:
 
